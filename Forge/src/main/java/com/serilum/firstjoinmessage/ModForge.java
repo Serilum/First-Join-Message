@@ -1,7 +1,7 @@
 package com.serilum.firstjoinmessage;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.firstjoinmessage.forge.config.IntegrateForgeConfig;
 import com.serilum.firstjoinmessage.forge.events.ForgeFirstSpawnEvent;
 import com.serilum.firstjoinmessage.util.Reference;

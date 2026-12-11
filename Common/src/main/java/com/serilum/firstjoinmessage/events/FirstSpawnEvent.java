@@ -1,8 +1,8 @@
 package com.serilum.firstjoinmessage.events;
 
-import com.natamus.collective.functions.ColourFunctions;
-import com.natamus.collective.functions.MessageFunctions;
-import com.natamus.collective.functions.PlayerFunctions;
+import com.serilum.collective.functions.ColourFunctions;
+import com.serilum.collective.functions.MessageFunctions;
+import com.serilum.collective.functions.PlayerFunctions;
 import com.serilum.firstjoinmessage.config.ConfigHandler;
 import com.serilum.firstjoinmessage.util.Reference;
 import net.minecraft.ChatFormatting;
